@@ -86,7 +86,7 @@ ul li::before {
     height: 28px;
     width: 28px;
     border-radius: 50%;
-    background-image: url(images/uncheck.png);
+    background-image: url(uncheck.png);
     background-size: cover;
     background-position: center;
     top: 8px;
@@ -100,7 +100,7 @@ ul li.checked {
 
 ul li.check::before {
     color: #666;
-    background-image: url(images/check.png);
+    background-image: url(check.png);
 }
 
 
